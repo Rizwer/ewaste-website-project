@@ -6,7 +6,7 @@
 <title>The Dangers of E-Waste - Mikael Rizvi-Syed</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>.page{display:none}#page-1{display:block}img{max-width:100%;height:auto}table{border-collapse:collapse}th,td{border:1px solid #b9c7be;padding:8px 12px;text-align:left}</style>
+<style>.page{display:none}#page-0{display:block}img{max-width:100%;height:auto}table{border-collapse:collapse}th,td{border:1px solid #b9c7be;padding:8px 12px;text-align:left}</style>
 <link rel="stylesheet" href="CSSFile.css">
 
 <script>
@@ -115,7 +115,8 @@ function toggleHistorySlideshow() {
   <div class="sidebar">
     <h3>Menu</h3>
     <ul>
-      <li><a href="#" class="active" onclick="return showPage('page-1');">About</a></li>
+      <li><a href="#" class="active" onclick="return showPage('page-0');">Home</a></li>
+      <li><a href="#" onclick="return showPage('page-1');">About</a></li>
       <li><a href="#" onclick="return showPage('page-2');">Dangers of E-Waste</a></li>
       <li><a href="#" onclick="return showPage('page-3');">How to Dispose</a></li>
       <li><a href="#" onclick="return showPage('page-4');">History</a></li>
@@ -135,6 +136,45 @@ function toggleHistorySlideshow() {
 
   <!-- MAIN CONTENT AREA -->
   <div class="content">
+    <!-- PAGE 0: HOME -->
+    <div id="page-0" class="page">
+      <div class="hero">
+        <h1>Welcome to E-Waste Awareness</h1>
+        <p class="byline">Created by Mikael Rizvi-Syed</p>
+      </div>
+
+      <p class="lead">Electronic waste is one of the fastest-growing waste problems in the world. Watch the two videos below, then explore the rest of the site to learn about the dangers of e-waste and how to dispose of it safely.</p>
+
+      <h2>Watch</h2>
+      <div class="video-grid">
+
+        <!-- VIDEO 1: replace the placeholder <div class="video-placeholder"> below with your video, for example:
+             <video controls preload="metadata" src="video1.mp4"></video>
+             or a YouTube embed:
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video 1" allowfullscreen></iframe> -->
+        <figure class="video-slot">
+          <div class="video-frame">
+            <div class="video-placeholder"><span class="video-play">&#9654;</span>Video 1 goes here</div>
+          </div>
+          <figcaption>Video 1: add a short caption here.</figcaption>
+        </figure>
+
+        <!-- VIDEO 2: replace the placeholder <div class="video-placeholder"> below with your video, for example:
+             <video controls preload="metadata" src="video2.mp4"></video>
+             or a YouTube embed:
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video 2" allowfullscreen></iframe> -->
+        <figure class="video-slot">
+          <div class="video-frame">
+            <div class="video-placeholder"><span class="video-play">&#9654;</span>Video 2 goes here</div>
+          </div>
+          <figcaption>Video 2: add a short caption here.</figcaption>
+        </figure>
+
+      </div>
+
+      <p>Ready to learn more? Start with <a href="#" onclick="return showPage('page-2');">The Dangers of E-Waste</a> or jump to <a href="#" onclick="return showPage('page-3');">How to Dispose</a> of your old electronics correctly.</p>
+    </div>
+
     <!-- PAGE 1: ABOUT -->
     <div id="page-1" class="page">
       <div class="hero">
@@ -599,6 +639,7 @@ function toggleHistorySlideshow() {
         <div class="col-box">
           <h3>1. Learn &amp; Research</h3>
           <ul>
+            <li><a href="#" onclick="return showPage('page-0');">Home</a></li>
             <li><a href="#" onclick="return showPage('page-1');">About This Website</a></li>
             <li><a href="#" onclick="return showPage('page-2');">The Dangers of E-Waste</a></li>
             <li><a href="#" onclick="return showPage('page-3');">How to Correctly Dispose of E-Waste</a></li>
@@ -745,6 +786,6 @@ document.querySelectorAll('img').forEach(function (img) {
   if (img.complete && img.naturalWidth === 0) hide();
 });
 </script>
-<script>showPage('page-1');</script>
+<script>showPage('page-0');</script>
 </body>
 </html>
